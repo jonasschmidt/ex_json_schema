@@ -7,8 +7,6 @@ defmodule ExJsonSchema.JsonSchemaDraft4TestSuiteTest do
     ignored_suites: [
       "optional/non-bmp-regex",
       "optional/ecmascript-regex",
-      # TODO: check this one
-      "optional/format/ipv6",
       "optional/float-overflow"
     ],
     ignored_tests: [

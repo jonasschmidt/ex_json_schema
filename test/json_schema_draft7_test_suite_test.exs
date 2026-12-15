@@ -9,8 +9,6 @@ defmodule ExJsonSchema.JsonSchemaDraft7TestSuiteTest do
       "optional/ecmascript-regex",
       "optional/format/time",
       "optional/format/idn-hostname",
-      # TODO: check this one
-      "optional/format/ipv6",
       "optional/float-overflow",
       # TODO: remove this once we have 2019-09 support
       "optional/cross-draft"
